@@ -1,0 +1,24 @@
+{
+  "name": "atividade-01",
+  "version": "1.0.0",
+  "description": "atividade 01",
+  "main": "file.js",
+  "type": "module",
+  "scripts": {
+    "start": "node file.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/estevantv/atividade-01.git"
+  },
+  "author": "Estevan Nogueira Caetano",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/estevantv/atividade-01/issues"
+  },
+  "homepage": "https://github.com/estevantv/atividade-01#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
